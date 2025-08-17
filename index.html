@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guide Prompts Veo3</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header, footer {
+      background: #0d47a1;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    h1 { font-size: 2rem; }
+    h2 { color: #0d47a1; margin-top: 2rem; }
+
+    pre {
+      background: #f4f4f4;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+
+    .section-block {
+      padding: 1rem;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border-left: 6px solid #1976d2;
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      margin: 1.5rem 0;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 15px;
+    }
+
+    .images-demo div {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .images-demo img {
+      border-radius: 8px;
+      width: 18%;
+      max-width: 300px;
+      height: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .images-demo img:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 1024px) {
+      h1 { font-size: 1.8rem; }
+      h2 { font-size: 1.5rem; }
+      .images-demo img { width: 22%; }
+    }
+
+    @media (max-width: 768px) {
+      header, footer { padding: 1rem; font-size: 0.95rem; }
+      h1 { font-size: 1.6rem; }
+      h2 { font-size: 1.3rem; }
+      pre { font-size: 0.85rem; }
+      .images-demo img { width: 30%; }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.4rem; }
+      h2 { font-size: 1rem; }
+      p, li { font-size: 0.9rem; }
+      .images-demo img { width: 45%; margin-bottom: 1rem; }
+      .images-demo div { gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 Guide Prompts Veo3</h1>
+  </header>
+
+  <main>
+    <section class="section-block">
+      <h2>❓ Qu'est ce qu'un prompt ?</h2>
+      <p>Un prompt est une instruction ou une demande spécifique donnée à une intelligence artificielle (IA) ou un programme afin qu'il effectue une tâche particulière. Dans le contexte de la génération de contenu avec des IA comme ChatGPT ou des générateurs vidéo, un prompt sert à guider l'IA sur ce que l'utilisateur souhaite obtenir comme résultat.</p>
+
+      <p><strong>Voici un exemple pour clarifier :</strong></p>
+      <h3>1. Dans le cas de ChatGPT (texte)</h3>
+      <p>Le prompt peut être une question, une demande ou une instruction que tu donnes à ChatGPT pour qu'il génère une réponse. Par exemple :</p>
+      <pre>
+Prompt : "Explique la théorie de la relativité d'Albert Einstein."
+ChatGPT répondra en expliquant la théorie de la relativité.
+      </pre>
+
+      <h3>2. Dans le cas de la génération vidéo</h3>
+      <p>Le prompt est une description détaillée de la scène ou du contenu que l'utilisateur souhaite que l'IA génère. Cela peut inclure des détails comme les personnages, l'environnement, les dialogues, la durée de la vidéo, et d'autres spécifications visuelles et auditives.</p>
+    </section>
+
+    <section class="section-block images-demo">
+      <h2>📷 Démonstrations visuelles</h2>
+      <div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Cherchez_ChatGPT.jpg" alt="Page d'accueil de ChatGPT">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Page_d%27accueil.jpg">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Collier_le_prompt.jpg" alt="Réponse JSON">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/R%C3%A9sultats_1.jpg" alt="Exemple vidéo 1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/R%C3%A9sultats_2.jpg" alt="Exemple vidéo 2">
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>💡 Exemple 1 : Une scène unique de 8 secondes</h2>
+      <p>
+        "Un vieux âge de 80 ans africain, portant un habit composé des couleurs du drapeau du Burkina Faso 🇧🇫. Il dit des choses drôles sur le championnat qui vient de débuter avec un ton moqueur, je veux un prompt où le vieux parle en français,fait moi un prompt de 8 seconde bien stylé utilisant obligatoirement ce modèle : Visual description (English):
+ 
+French dialogue:
+ 
+Voice & emotion
+NB: Pas en Json seulement un simple prompt"
+      </p>
+      <p>Normalement chatgpt vous donnera la reponse en francais. copier la requête suivante et coller sur chatgpt : " Le prompt doit être en anglais, seulement le dialogue en français" </p>
+      <pre>
+ Copiez la section semblable qui se presentera apres comme reponse :
+ Visual description:
+An 80-year-old African man, wearing clothes in the colors of the Burkina Faso flag 🇧🇫 (green, yellow, red). He is standing in a stadium, with a mocking smile, watching the soccer players warm up. The background shows fans in the stands and players getting ready for the match. The lighting is bright, creating a sunny atmosphere.
+
+French dialogue:
+"Hahaha ! Ce championnat, c’est plus un cirque qu'un match de foot ! Ils courent comme des poules sans tête !"
+
+Voice & emotion:
+The character's voice is slow, full of wisdom, but with a hint of mockery. He laughs lightly while speaking, his tone amused and sarcastic 
+      </pre>
+    </section>
+    *Maintenant il vous suffit de copier et aller coller sur le veo3 pour generer la video.
+
+    <section class="section-block">
+      <h2>💡 Exemple 2 : Vidéo multi-scènes de 8 secondes chacune</h2>
+      <p>
+        "Créé une vidéo en sections par scène de 8 secondes chacune qui seront assemblées pour en faire une vidéo complète. Un vieux de 80 ans africain, portant un habit composé des couleurs du drapeau du Burkina Faso 🇧🇫. Il dit des choses drôles sur le championnat qui vient de débuter avec un ton moqueur, je veux un prompt , où le vieux parle en français,en utilisant obligatoirement ce modèle : Visual description (English):
+ 
+French dialogue:
+ 
+Voice & emotion.NB: Pas en Json seulement un simple prompt"
+      </p>
+ <p>Normalement chatgpt vous donnera la reponse en francais. copier la requête suivante et coller sur chatgpt : " Le prompt doit être en anglais, seulement le dialogue en français" </p>
+      <pre>
+<b>Section 1</b>
+Visual description (English):
+An 80-year-old African man, wearing clothes in the colors of the Burkina Faso flag 🇧🇫 (green, yellow, red), stands in a stadium. He looks around with a smile, as players warm up in the background. The sun is shining brightly, creating a warm, vibrant atmosphere.
+
+French dialogue:
+"Hahaha ! Ce championnat, c’est plus un cirque qu'un match de foot !"
+
+Voice & emotion:
+His voice is slow, amused, with a bit of mockery. He laughs lightly while speaking, giving a sense of wisdom and humor.
+
+<b>Section 2</b>
+Visual description (English):
+The elderly man now turns to face the camera directly, his expression more pronounced, with a mocking grin. In the background, the players continue to stretch and jog around.
+
+French dialogue:
+"Ils courent comme des poules sans tête !"
+
+Voice & emotion:
+He laughs even more, his tone sarcastic and playful. The laughter is genuine, as if he’s enjoying the spectacle.
+<b>Section 3</b>
+Visual description (English):
+The man shakes his head in disbelief, still smiling, as the camera zooms in on his face. Fans in the stands cheer lightly, and the stadium is filled with energy.
+
+French dialogue:
+"Je parie que les tortues courent plus vite que ça !"
+
+Voice & emotion:
+His voice is teasing and filled with amusement, as he shakes his head. He’s enjoying the situation and his own humor.
+
+<b>Section 4</b>
+Visual description (English):
+He looks at the players again, then back at the camera, giving a satisfied smile. The camera pulls back to show the full stadium with more action in the background.
+
+French dialogue:
+"On dirait que ce sont des acteurs, pas des footballeurs !"
+
+Voice & emotion:
+His voice is relaxed and confident, continuing with his sarcastic tone. The laughter is still in the background, showing his enjoyment of the moment
+      </pre>
+
+      <p>Conseil : après avoir généré les vidéos, vous pouvez les monter sur des applications comme CapCut, Filmora, VNmate, etc.</p>
+    </section>
+
+    <section class="section-block video-section">
+      <h2>🎥 Résultats vidéos</h2>
+      <p><strong>Exemple 1 :</strong></p>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/tKFQoOvtdHo?vq=hd1080" title="Résultat vidéo Exemple 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+
+      <p><strong>Exemple 2 :</strong></p>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/aT2c5MnZMWw?vq=hd1080" title="Résultat vidéo Exemple 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Guide Veo3 | DigitalMind Services Pro</p>
+  </footer>
+</body>
+</html>
